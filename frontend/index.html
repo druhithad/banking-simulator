@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Welcome to our Banking Application</h1>
+
+<div class="button-container">
+    <button onclick="showSection('create')">Create Account</button>
+    <button onclick="showSection('deposit')">Deposit</button>
+    <button onclick="showSection('withdraw')">Withdraw</button>
+    <button onclick="showSection('transfer')">Transfer</button>
+    <button onclick="showSection('view')">View Account</button>
+</div>
+
+<hr>
+
+<!-- CREATE ACCOUNT -->
+<div id="create" class="section">
+    <h2>Create Account</h2>
+    <input id="c-acc" placeholder="Account Number"><br><br>
+    <input id="c-name" placeholder="Enter Name"><br><br>
+    <button onclick="createAccount()">Submit</button>
+    <p id="create-result"></p>
+</div>
+
+<!-- DEPOSIT -->
+<div id="deposit" class="section">
+    <h2>Deposit Money</h2>
+    <input id="d-acc" placeholder="Account Number"><br><br>
+    <input id="d-amount" placeholder="Amount"><br><br>
+    <button onclick="deposit()">Submit</button>
+    <p id="deposit-result"></p>
+</div>
+
+<!-- WITHDRAW -->
+<div id="withdraw" class="section">
+    <h2>Withdraw Money</h2>
+    <input id="w-acc" placeholder="Account Number"><br><br>
+    <input id="w-amount" placeholder="Amount"><br><br>
+    <button onclick="withdraw()">Submit</button>
+    <p id="withdraw-result"></p>
+</div>
+
+<!-- TRANSFER -->
+<div id="transfer" class="section">
+    <h2>Transfer Money</h2>
+    <input id="t-from" placeholder="From Account"><br><br>
+    <input id="t-to" placeholder="To Account"><br><br>
+    <input id="t-amount" placeholder="Amount"><br><br>
+    <button onclick="transfer()">Submit</button>
+    <p id="transfer-result"></p>
+</div>
+
+<!-- VIEW ACCOUNT DETAILS -->
+<div id="view" class="section">
+    <h2>View Account Details</h2>
+    <input id="v-acc" placeholder="Account Number"><br><br>
+    <button onclick="viewAccount()">Check</button>
+    <pre id="view-result"></pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
